@@ -37,7 +37,6 @@ h2 {
     color: #333;
 }
 
-/* ======= INPUT E BOTÃO PRINCIPAL ======= */
 #entrada {
     width: 70%;
     padding: 10px;
@@ -66,7 +65,6 @@ h2 {
     background-color: #004ec2;
 }
 
-/* ======= LISTAS ======= */
 ol {
     padding-left: 0;
 }
@@ -89,9 +87,8 @@ li:hover {
     background: #e8e8e8;
 }
 
-/* ======= TEXTO DA TAREFA ======= */
 li span {
-    flex: 1; /* ocupa o espaço sobrando */
+    flex: 1; 
 }
 
 .concluida {
@@ -99,7 +96,6 @@ li span {
     color: #666;
 }
 
-/* ======= BOTÕES DE EDITAR E REMOVER ======= */
 button {
     cursor: pointer;
 }
@@ -111,7 +107,7 @@ li button {
     font-size: 14px;
 }
 
-li button:nth-child(3) { /* botão editar */
+li button:nth-child(3) { 
     background-color: #FFD43B;
 }
 
@@ -119,7 +115,7 @@ li button:nth-child(3):hover {
     background-color: #e6c238;
 }
 
-li button:nth-child(4) { /* botão remover */
+li button:nth-child(4) { 
     background-color: #FF6B6B;
     color: white;
 }
@@ -128,10 +124,10 @@ li button:nth-child(4):hover {
     background-color: #d95353;
 }
 
-/* ======= AVISO ======= */
 #aviso {
     color: red;
     font-size: 14px;
     margin-bottom: 10px;
     height: 18px;
+
 }
