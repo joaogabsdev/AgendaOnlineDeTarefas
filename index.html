@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Online</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="centro">
+        <h1>Agenda Online de Tarefas</h1>
+        <p id="aviso"></p>
+        <input type="text" placeholder="Digite uma tarefa" id="entrada">
+        <button id="botaoAdd">Adicionar</button>
+        <hr>
+        <div id="listas">
+            <div class="coluna">
+                <h2>Concluídas</h2>
+                <ol id="listaConcluidas"></ol>
+            </div>
+
+            <div class="coluna">
+                <h2>Não concluídas</h2>
+                <ol id="listaNaoConcluidas"></ol>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
